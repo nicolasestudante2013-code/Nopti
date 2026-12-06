@@ -12,7 +12,7 @@ jobs:
 
       - name: Extrair o projeto
         run: |
-          if [ -f Otimizador.zip ]; then unzip -o Otimizador.zip; fi
+          for f in *.zip; do unzip -o "$f"; done
 
       - uses: actions/setup-java@v4
         with:
